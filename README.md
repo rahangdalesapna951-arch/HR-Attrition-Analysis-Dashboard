@@ -37,7 +37,7 @@ The project follows a full data pipeline:
 
 ## 📊 Dataset
 
-- **Source:** [IBM HR Analytics Employee Attrition Dataset](https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset) — Kaggle
+- IBM HR Analytics Employee Attrition Dataset
 - **Size:** 1,470 rows × 35 columns (38 after feature engineering)
 - **Target Variable:** Attrition (Yes/No)
 - **Key Columns:** Age, Department, MonthlyIncome, OverTime, JobRole, WorkLifeBalance, YearsAtCompany
